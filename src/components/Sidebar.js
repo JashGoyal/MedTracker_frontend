@@ -1,4 +1,4 @@
-import { NavLink, useNavigate } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 const NAV = [
   {
@@ -42,7 +42,6 @@ const NAV = [
 ];
 
 function Sidebar() {
-  const navigate = useNavigate();
 
   const logout = () => {
     localStorage.clear();

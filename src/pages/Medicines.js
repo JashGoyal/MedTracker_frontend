@@ -39,7 +39,7 @@ function Medicines() {
   useEffect(() => {
     if (urlQuery) setSearch(urlQuery);
     fetchMedicines();
-  }, []);
+  }, [urlQuery]);
 
   const fetchMedicines = async () => {
     try {
